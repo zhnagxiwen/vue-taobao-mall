@@ -1,38 +1,71 @@
-# untitled1
+# 淘宝商城前端克隆 / Taobao Mall Frontend Clone
 
-This template should help get you started developing with Vue 3 in Vite.
+基于 Vue 3 + Vue Router 4 构建的淘宝系前端页面 1:1 还原项目。  
+A 1:1 recreation of Taobao-style frontend pages built with Vue 3 + Vue Router 4.
 
-## Recommended IDE Setup
+---
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 页面 / Pages
 
-## Recommended Browser Setup
+| 路由 / Route | 页面 / Page |
+|---|---|
+| `/` | 爱淘宝首页 / Ai Taobao Home |
+| `/taobao-home` | 淘宝网首页 / Taobao Home |
+| `/product-detail` | 商品详情页 / Product Detail |
+| `/login` | 登录页 / Login |
+| `/my-orders` | 已买到的宝贝 / My Orders |
+| `/favorite-items` | 收藏的宝贝 / Favorite Items |
+| `/follow-shops` | 关注店铺 / Follow Shops |
+| `/cart` | 购物车 / Shopping Cart |
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+---
 
-## Customize configuration
+## 技术栈 / Tech Stack
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+- **框架 / Framework**: Vue 3 (Composition API)
+- **路由 / Router**: Vue Router 4
+- **构建 / Build**: Vite
+- **样式 / Style**: CSS (CSS Custom Properties)
 
-## Project Setup
+---
+
+## 快速开始 / Quick Start
 
 ```sh
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
+浏览器打开 `http://localhost:5173` 即可查看。  
+Open `http://localhost:5173` in your browser.
 
-```sh
-npm run build
+---
+
+
+## 项目结构 / Project Structure
+
 ```
+src/
+├── assets/styles/        # 全局样式 / Global Styles
+├── components/common/    # 公共组件 / Shared Components
+│   ├── TopBar.vue        # 顶部导航 / Top Navigation
+│   ├── SidebarMy.vue     # 我的淘宝侧边栏 / My Taobao Sidebar
+│   ├── FloatToolbar.vue  # 右侧悬浮工具栏 / Floating Toolbar
+│   └── FooterBar.vue     # 底部页脚 / Footer
+├── router/               # 路由配置 / Router Config
+├── views/                # 8 个页面组件 / 8 Page Components
+│   ├── AiTaobaoHome.vue
+│   ├── TaobaoHome.vue
+│   ├── ProductDetail.vue
+│   ├── Login.vue
+│   ├── MyOrders.vue
+│   ├── FavoriteItems.vue
+│   ├── FollowShops.vue
+│   └── Cart.vue
+├── App.vue
+└── main.js
+public/images/            # 图片资源 / Image Assets
+```
+
+---
+
