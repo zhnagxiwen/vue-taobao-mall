@@ -1,4 +1,4 @@
-# 淘宝商城前端克隆 / Taobao Mall Frontend Clone
+# 淘宝前端复刻 Taobao Mall Frontend Clone
 
 基于 Vue 3 + Vue Router 4 构建的淘宝系前端页面 1:1 还原项目。  
 A 1:1 recreation of Taobao-style frontend pages built with Vue 3 + Vue Router 4.
